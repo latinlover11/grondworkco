@@ -204,6 +204,16 @@
     align-items:center;
     padding-bottom:42px;
   }
+  .hero-copy{
+    max-width:720px;
+    padding:40px 44px;
+    background:linear-gradient(135deg, rgba(20,24,26,.88), rgba(20,24,26,.72));
+    border:1px solid rgba(255,249,240,.14);
+    border-radius:calc(var(--radius) * 1.5);
+    box-shadow:0 24px 60px rgba(0,0,0,.35);
+    backdrop-filter:blur(10px);
+    -webkit-backdrop-filter:blur(10px);
+  }
   .hero-eyebrow{
     color:#C87955; font-size:14px; letter-spacing:0.02em;
     margin-bottom:22px; display:flex; align-items:center; gap:10px;
@@ -248,7 +258,11 @@
     grid-template-columns:repeat(3,1fr);
     gap:24px;
     border-top:1px solid var(--line);
-    padding-top:26px;
+    padding:26px 32px;
+    background:linear-gradient(180deg, rgba(20,24,26,.55), rgba(20,24,26,.78));
+    border-radius:calc(var(--radius) * 1.5);
+    backdrop-filter:blur(8px);
+    -webkit-backdrop-filter:blur(8px);
   }
   .hero-stat{display:flex; align-items:baseline; gap:14px;}
   .hero-stat b{font-family:'Fraunces', serif; font-size:30px; font-weight:460; color:var(--ember-bright);}
@@ -440,7 +454,8 @@
     .nav-toggle{display:flex;}
     .hero{min-height:0;}
     .hero-grid{gap:28px; padding-bottom:32px;}
-    .hero-stat-panel{grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; padding-top:18px;}
+    .hero-copy{padding:28px 24px;}
+    .hero-stat-panel{grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; padding:20px 16px;}
     .hero-stat{align-items:flex-start; flex-direction:column; gap:2px;}
     .hero-stat b{font-size:25px;}
     .hero-stat span{font-size:11px; line-height:1.25;}
@@ -643,7 +658,7 @@
   <div class="hero-photo" id="hero-photo" aria-hidden="true"></div>
   <div class="wrap">
     <div class="hero-grid">
-      <div>
+      <div class="hero-copy">
         <div class="hero-eyebrow">Hardscaping · Fencing · Lawn care</div>
         <h1>Outdoor spaces built to last.</h1>
         <p class="hero-sub">Hardscaping, fencing, and lawn care for Longmont and Boulder County — planned, built, and kept by one crew.</p>

@@ -12,6 +12,8 @@ STYLE_RE = re.compile(r"<style(?:\s[^>]*)?>([\s\S]*?)</style>", re.IGNORECASE)
 ROOT = Path(__file__).parent
 DIST = ROOT / "dist"
 SKIP_DIRS = {".git", "dev-archive", "claudplan4gg", "__pycache__", "dist", "docs"}
+# Dev-only pages kept in the repo but never shipped (noindex, unlinked).
+SKIP_FILES = {"theme-lab.html"}
 # Originals kept in the repo but never shipped: pages reference the .webp
 # twins (only og-image.jpg is referenced anywhere), so copying these to
 # dist/ is ~3.3 MB of dead deploy weight.
@@ -505,7 +507,7 @@ def inject_twitter_card(content: str) -> str:
 
 
 def should_skip(path: Path) -> bool:
-    return any(part in SKIP_DIRS for part in path.parts)
+    return any(part in SKIP_DIRS for part in path.parts) or path.name in SKIP_FILES
 
 
 # --- intrinsic image dimensions --------------------------------------------
