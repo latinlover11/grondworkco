@@ -386,6 +386,101 @@
 
   // build.py turns the old inline gallery handlers into data attributes; this
   // hands those clicks back to the page's own openLightbox/switchCasePhoto.
+  // Service pages put openLightbox(...) on their photo buttons, but only the
+  // case-study pages and work.html define the function and ship the modal, so
+  // on the service pages the click did nothing. One guarded implementation
+  // here fixes every page at once; any page that already defines its own (the
+  // case studies, work.html) keeps it, because their inline scripts run before
+  // this deferred file.
+  if (typeof window.openLightbox !== 'function') {
+    var lbModal = null, lbImg = null, lbCaption = null, lbReturnFocus = null;
+
+    function ensureLightbox() {
+      if (lbModal) return lbModal;
+      lbModal = document.getElementById('lightbox-modal');
+      if (lbModal) lbModal.classList.add('lightbox-shared');
+      if (!lbModal) {
+        lbModal = document.createElement('div');
+        lbModal.className = 'lightbox-modal lightbox-shared';
+        lbModal.id = 'lightbox-modal';
+        lbModal.setAttribute('role', 'dialog');
+        lbModal.setAttribute('aria-modal', 'true');
+        lbModal.setAttribute('aria-label', 'Project photo');
+
+        var content = document.createElement('div');
+        content.className = 'lightbox-content';
+
+        var close = document.createElement('button');
+        close.type = 'button';
+        close.className = 'lightbox-close';
+        close.setAttribute('aria-label', 'Close photo');
+        close.textContent = '\u00d7';
+
+        var img = document.createElement('img');
+        img.alt = '';
+
+        var caption = document.createElement('div');
+        caption.className = 'lightbox-caption';
+
+        content.appendChild(close);
+        content.appendChild(img);
+        content.appendChild(caption);
+        lbModal.appendChild(content);
+        document.body.appendChild(lbModal);
+      }
+      lbImg = lbModal.querySelector('img');
+      lbCaption = lbModal.querySelector('.lightbox-caption');
+      return lbModal;
+    }
+
+    window.openLightbox = function (src, caption) {
+      if (!src) return;
+      var modal = ensureLightbox();
+      if (!modal || !lbImg) return;
+      lbImg.src = src;
+      lbImg.alt = caption || '';
+      if (lbCaption) lbCaption.textContent = caption || '';
+      lbReturnFocus = document.activeElement;
+      modal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      var close = modal.querySelector('.lightbox-close');
+      if (close) close.focus();
+    };
+
+    window.closeLightbox = function (event) {
+      if (!lbModal || !lbModal.classList.contains('open')) return;
+      if (event) {
+        var target = event.target;
+        var onBackdrop = target === lbModal;
+        var onClose = target && target.closest && target.closest('.lightbox-close');
+        if (!onBackdrop && !onClose) return;
+      }
+      lbModal.classList.remove('open');
+      document.body.style.overflow = '';
+      if (lbImg) lbImg.removeAttribute('src');
+      if (lbReturnFocus && lbReturnFocus.focus) lbReturnFocus.focus();
+      lbReturnFocus = null;
+    };
+
+    // Backdrop and close-button clicks. Bound on the document so a modal built
+    // later is covered without re-wiring, and only acted on while it is open.
+    document.addEventListener('click', function (event) {
+      if (!lbModal || !lbModal.classList.contains('open')) return;
+      var target = event.target;
+      if (!target || typeof target.closest !== 'function') return;
+      if (target === lbModal || target.closest('.lightbox-close')) {
+        event.preventDefault();
+        window.closeLightbox();
+      }
+    });
+
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && lbModal && lbModal.classList.contains('open')) {
+        window.closeLightbox();
+      }
+    });
+  }
+
   function wireGalleryTriggers() {
     function call(name, args) {
       if (typeof window[name] !== 'function') return false;

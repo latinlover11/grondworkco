@@ -840,3 +840,33 @@ a.nav-campaign:focus-visible {
   html{scroll-behavior:auto !important;}
   .lightbox-modal, .gallery-card, .thumb-btn{transition:none !important;}
 }
+
+/* Lightbox for the modal site.js builds on the service pages. Every rule is
+   scoped to .lightbox-shared on purpose: the case-study pages and work.html
+   ship their own modal with their own inline styles, and site.css loads after
+   those <style> blocks, so an unscoped rule here would silently restyle them.
+   Colours are literal because the backdrop is dark on every page. */
+.lightbox-modal.lightbox-shared{
+  display:none; position:fixed; inset:0; z-index:1000;
+  background:var(--lightbox-backdrop, rgba(10,12,13,0.92));
+  backdrop-filter:blur(8px);
+  align-items:center; justify-content:center; padding:24px;
+}
+.lightbox-modal.lightbox-shared.open{display:flex;}
+.lightbox-shared .lightbox-content{
+  position:relative; max-width:1000px; width:100%; max-height:90vh;
+  display:flex; flex-direction:column; align-items:center;
+}
+.lightbox-shared .lightbox-content img{
+  max-width:100%; max-height:80vh; object-fit:contain;
+  /* Literal values on purpose: the case-study pages define their own
+     --radius/--ink/--line, and site.css loads after their <style>, so a var()
+     here would resolve against site.css's :root and silently restyle them.
+     The backdrop is dark on every page, so light text is right in both themes. */
+  border-radius:4px; border:1px solid rgba(236,231,221,0.12);
+}
+.lightbox-shared .lightbox-caption{margin-top:12px; color:#ECE7DD; font-size:15px; text-align:center;}
+.lightbox-shared .lightbox-close{
+  position:absolute; top:-40px; right:0; background:none; border:none;
+  color:#ECE7DD; font-size:32px; cursor:pointer; line-height:1;
+}
