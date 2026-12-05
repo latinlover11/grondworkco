@@ -2,7 +2,7 @@
 
 ## Overview
 
-Eleven finished-project pages forming the site's portfolio. The build treats
+Thirteen finished-project pages forming the site's portfolio. The build treats
 them as a linked set: each page automatically gets a "related projects"
 section pointing at its three closest siblings.
 
@@ -13,7 +13,8 @@ section pointing at its three closest siblings.
   `lafayette-cedar-fence.html`, `lafayette-downspout-drainage.html`,
   `lakewood-privacy-fence.html`, `longmont-flagstone-entry.html`,
   `river-rock-parking-pad.html`, `seasonal-landscape-cleanup.html`,
-  `vertical-flagstone-longmont.html`
+  `vertical-flagstone-longmont.html`, `loveland-cedar-privacy-fence.html`,
+  `loveland-aspen-removal.html`
 - Topic classification is derived from the filename at build time
   (`build.py` `CASE_TOPICS`, lines 126–132): fence, drainage, stone,
   hardscape, planting.

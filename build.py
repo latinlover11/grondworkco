@@ -31,7 +31,7 @@ COPY_DIRS = {"fonts"}
 # originals waiting to be sorted into a gallery (each is 5-6 MB). `img/` is
 # copied verbatim, so a new drop-off lands in dist/ at ~50 MB unless it is named
 # here. Add the folder, not the files, so nothing has to be re-listed per photo.
-IMG_STAGING = ("img/photos-to-sort/", "img/case-studies/loveland_fence_job/")
+IMG_STAGING = ("img/photos-to-sort/", "img/case-studies/loveland_fence_job/", "img/case-studies/loveland_aspen_job/")
 
 # Print PDFs regenerated from their HTML sources on every build.
 PDF_JOBS = [
@@ -92,7 +92,7 @@ FOOTER = '''<footer class="site-footer">
         <a href="tel:+17208930394">(720) 893-0394</a>
         <a href="mailto:cmoneyq11@gmail.com">Email us</a>
         <span>Free on-site estimates</span>
-        <span>Longmont &amp; Boulder County</span>
+        <span>Longmont, Loveland &amp; Boulder County</span>
       </div>
     </div>
     <div class="site-footer-bottom">
@@ -162,6 +162,7 @@ CASE_TOPICS = {
     "stone": ("flagstone", "gravel", "river-rock", "bluestone", "edging", "steps"),
     "hardscape": ("patio", "wall", "terrace", "pad", "entry"),
     "planting": ("xeriscape", "planting", "cleanup", "bed"),
+    "tree": ("tree", "aspen"),
 }
 
 
