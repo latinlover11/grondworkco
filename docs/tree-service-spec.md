@@ -17,7 +17,7 @@
 - Reciprocal link: the fence case study's Result section now points at the aspen page, and the aspen page points back twice (story + sidebar).
 - `CASE_TOPICS` gained `"tree": ("tree", "aspen")`.
 - `sitemap.xml` 38 → 39 locs. Build 41 pages, `check_links.py` clean.
-- **Held on purpose, pending House:** were the rounds hauled or left, and whether aspen regrowth is offered. Copy says only what the photo shows ("cut into rounds and stacked").
+- **Answered 2026-12-05:** the rounds were **left on site for the customer** (their firewood), and regrowth is **on request, paid return visit** — the page now says aspen regrows from the roots and that a return visit is quoted when it comes up. No regrowth promise is made up front.
 - **Not included:** `img/photos-to-sort/tree-removal/` holds three more frames from the same timestamps (`110645`, `110647`, `125543`) that were not in the folder House pointed at. Left out of the page until he says to add them.
 
 ---
