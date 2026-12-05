@@ -10,7 +10,10 @@ verifies, entirely offline:
     Netlify-style variants: a link to `blog/` or `about` resolves to
     `blog/index.html` / `about.html`)
   * `#fragment` anchors (same-page and cross-page) match a real id= / name=
-    attribute in the target page
+    attribute in the target page — except parameter fragments such as
+    `#service=fencing`, which site.js reads client-side and which are
+    deliberately not element ids (they keep the page's canonical, which
+    has no query string, as its only address)
   * every <img src>, og:image meta, JSON-LD "image" field, and CSS url()
     background points at a file that exists
   * no case-mismatches in filenames (invisible on Windows/macOS, but Netlify
@@ -253,6 +256,10 @@ def main():
             if frag:
                 if found.suffix.lower() not in PAGE_EXT:
                     continue  # fragment on a non-page (rare) - ignore
+                # Parameter fragments (#service=fencing, #src=home-card) are
+                # read by JS, not navigated to an element — not anchors.
+                if re.fullmatch(r"\??[\w-]+=[^&]*(?:&[\w-]+=[^&]*)*", frag):
+                    continue
                 if frag and frag not in anchors_of(found):
                     missing = f"no id/name '{frag}' in {found.relative_to(root).as_posix()}"
                     broken_anchors.append((page_rel, line, raw, missing))

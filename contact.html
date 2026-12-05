@@ -423,12 +423,18 @@
 
   <script>
     // Preselect a service when a visitor arrives from a case study CTA.
-    var requestedService = new URLSearchParams(window.location.search).get('service');
+    // Internal CTAs use the fragment (#service=fencing) so the query-free
+    // canonical stays the page's only address; a shared ?service= still works.
+    var pageQuery = new URLSearchParams(window.location.search);
+    var pageHash = new URLSearchParams(window.location.hash.replace(/^#\?/, ''));
+    var requestedService = pageQuery.get('service') || pageHash.get('service');
     var serviceSelect = document.getElementById('service');
-    if (requestedService && serviceSelect) serviceSelect.value = requestedService;
+    if (requestedService && serviceSelect && Array.prototype.some.call(serviceSelect.options, function (option) {
+      return option.value === requestedService;
+    })) serviceSelect.value = requestedService;
 
     // Record which marketing channel sent the visitor (e.g. ?src=nextdoor).
-    var requestedSource = new URLSearchParams(window.location.search).get('src');
+    var requestedSource = pageQuery.get('src') || pageHash.get('src');
     var sourceInput = document.getElementById('source');
     if (requestedSource && sourceInput && /^[a-z0-9-]{1,40}$/i.test(requestedSource)) sourceInput.value = requestedSource;
 

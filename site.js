@@ -1,11 +1,29 @@
 // Shared site interactions and form enhancements.
 (function () {
+  // Internal CTAs carry the preselect/source in the fragment
+  // (/contact#service=fencing) rather than the query: a fragment is never
+  // sent to the server and crawlers treat it as the same URL, so the
+  // clean page stays the only indexable/copyable address and its
+  // canonical (which has no query) points at itself. Values already
+  // shared with a query string (?service= / ?src= from flyers, QR codes
+  // and old links) still work — the query wins when both are present.
+  function pageParams() {
+    var params = new URLSearchParams(window.location.search);
+    var hash = window.location.hash.replace(/^#\??/, '');
+    if (hash) {
+      new URLSearchParams(hash).forEach(function (value, key) {
+        if (!params.has(key)) params.set(key, value);
+      });
+    }
+    return params;
+  }
+
   function initializeContactForm() {
     var form = document.querySelector('form[action*="formspree.io"]');
     var service = document.getElementById('service');
     if (!form || !service) return;
 
-    var params = new URLSearchParams(window.location.search);
+    var params = pageParams();
 
     // Record where the lead came from: ?src=nextdoor, ?utm_source=gbp, etc.
     var sourceField = document.getElementById('source');
@@ -120,7 +138,7 @@
   }
 
   function requestedService() {
-    var params = new URLSearchParams(window.location.search);
+    var params = pageParams();
     var aliases = { hardscape: 'hardscaping', lawn: 'lawn-care', maintenance: 'lawn-care' };
     var value = aliases[params.get('service')] || params.get('service') || '';
     return value;
