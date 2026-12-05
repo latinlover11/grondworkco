@@ -27,6 +27,11 @@ IMG_EXCLUDE = {
 }
 COPY_FILES = {"site.css", "site.js", "sitemap.xml", "robots.txt", "favicon.ico"}
 COPY_DIRS = {"fonts"}
+# Photo drop-off directories kept in the repo but never shipped: full-size phone
+# originals waiting to be sorted into a gallery (each is 5-6 MB). `img/` is
+# copied verbatim, so a new drop-off lands in dist/ at ~50 MB unless it is named
+# here. Add the folder, not the files, so nothing has to be re-listed per photo.
+IMG_STAGING = ("img/photos-to-sort/", "img/case-studies/loveland_fence_job/")
 
 # Print PDFs regenerated from their HTML sources on every build.
 PDF_JOBS = [
@@ -990,7 +995,7 @@ def main() -> None:
         destination = DIST / relative
         if path.suffix.lower() in {".html", ".htm"}:
             build_html(path, destination)
-        elif path.name in COPY_FILES or (relative.parts[0] in COPY_DIRS | {"img"} and relative.as_posix() not in IMG_EXCLUDE and not relative.as_posix().startswith("img/photos-to-sort/")):
+        elif path.name in COPY_FILES or (relative.parts[0] in COPY_DIRS | {"img"} and relative.as_posix() not in IMG_EXCLUDE and not relative.as_posix().startswith(IMG_STAGING)):
             destination.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(path, destination)
     site_css = DIST / "site.css"

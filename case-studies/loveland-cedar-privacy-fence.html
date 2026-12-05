@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cedar Privacy Fence in Loveland, CO | Waxwing</title>
+<meta name="description" content="Ten posts, seventy feet of cedar, two days in Loveland: old chain link out, the old gate rehung, posts set two feet deep around pine roots and irrigation.">
+<link rel="canonical" href="https://waxwinglandscaping.com/case-studies/loveland-cedar-privacy-fence.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,340;9..144,460;9..144,560&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg: #14181A;
+    --bg-panel: #1B211F;
+    --bg-panel-alt: #202521;
+    --ink: #ECE7DD;
+    --ink-muted: #9AA39B;
+    --ember: #C16A2E;
+    --ember-bright: #E08A3E;
+    --moss: #6E8367;
+    --line: rgba(236,231,221,0.12);
+    --radius: 4px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Work Sans', sans-serif;
+    font-size:16px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{
+    font-family:'Fraunces', serif;
+    font-weight:560;
+    margin:0;
+    letter-spacing:-0.01em;
+  }
+  p{margin:0;}
+  a{color:inherit; text-decoration:none;}
+  img{max-width:100%;display:block;}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 32px;}
+  :focus-visible{outline:2px solid var(--ember-bright); outline-offset:3px;}
+
+  /* Header */
+  header{
+    position:sticky; top:0; z-index:50;
+    background:rgba(20,24,26,0.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:18px 32px;
+    max-width:1100px; margin:0 auto;
+  }
+  .brand{
+    font-family:'Fraunces', serif; font-size:20px; font-weight:560;
+    display:flex; align-items:baseline; gap:8px;
+  }
+  .brand span{color:var(--ember-bright); font-style:italic; font-weight:460;}
+  .nav-links{display:flex; gap:28px; list-style:none; margin:0; padding:0; font-size:14.5px;}
+  .nav-links a{color:var(--ink-muted); transition:color .2s ease;}
+  .nav-links a:hover, .nav-links a.active{color:var(--ember-bright);}
+  .nav-cta{
+    background:var(--ember); color:#16130E; padding:9px 18px; border-radius:var(--radius);
+    font-size:14px; font-weight:600; transition:background .2s ease;
+  }
+  .nav-cta:hover{background:var(--ember-bright);}
+
+  .nav-toggle{
+    display:none; background:none; border:none; padding:8px; cursor:pointer;
+    flex-direction:column; gap:5px; justify-content:center;
+  }
+  .nav-toggle span{
+    display:block; width:24px; height:2px; background:var(--ink);
+    transition:transform .25s ease, opacity .25s ease;
+  }
+  .nav-toggle.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+  .nav-toggle.open span:nth-child(2){opacity:0;}
+  .nav-toggle.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+  .nav-mobile-panel{
+    display:none; flex-direction:column; background:var(--bg); border-bottom:1px solid var(--line);
+  }
+  .nav-mobile-panel.open{display:flex;}
+  .nav-mobile-panel a{
+    padding:16px 32px; color:var(--ink-muted); font-size:15px; border-top:1px solid var(--line);
+  }
+
+  /* Breadcrumbs */
+  .breadcrumbs{
+    padding:24px 0 0;
+    font-size:13px; color:var(--ink-muted);
+    display:flex; align-items:center; gap:8px;
+  }
+  .breadcrumbs a:hover{color:var(--ember-bright);}
+
+  /* Case Hero */
+  .case-hero{
+    padding:40px 0 56px;
+    border-bottom:1px solid var(--line);
+  }
+  .case-hero-eyebrow{
+    color:#55624B; font-size:13px; font-weight:600; letter-spacing:0.06em;
+    text-transform:uppercase; margin-bottom:12px; display:flex; align-items:center; gap:10px;
+  }
+  .case-hero-eyebrow::before{content:''; width:24px; height:1px; background:var(--moss);}
+  .case-hero h1{
+    font-size:clamp(32px, 4.5vw, 54px);
+    line-height:1.08;
+    max-width:22ch;
+    margin-bottom:20px;
+  }
+  .case-hero-media{
+    margin:32px 0 0;
+  }
+  .case-hero-media img{
+    width:100%; height:auto; border-radius:var(--radius); border:1px solid var(--line);
+  }
+  .case-hero-media figcaption{
+    margin-top:10px; font-size:13.5px; color:var(--ink-muted);
+  }
+  .case-meta-grid{
+    display:grid; grid-template-columns:repeat(auto-fit, minmax(180px, 1fr));
+    gap:16px; margin-top:32px;
+  }
+  .meta-card{
+    background:var(--bg-panel); border:1px solid var(--line);
+    padding:16px 20px; border-radius:var(--radius);
+  }
+  .meta-card label{font-size:11.5px; color:var(--ink-muted); text-transform:uppercase; letter-spacing:0.05em; display:block; margin-bottom:4px;}
+  .meta-card .meta-value{font-size:15px; font-weight:600; color:var(--ember-text);}
+
+  /* Story Layout */
+  .story-layout{
+    display:grid; grid-template-columns:1fr 320px; gap:56px;
+    padding:64px 0;
+  }
+  .story-main{display:flex; flex-direction:column; gap:40px;}
+  .story-sidebar{
+    display:flex; flex-direction:column; gap:24px; position:sticky; top:96px; height:fit-content;
+  }
+
+  .story-section h2{
+    font-size:26px; margin-bottom:14px; color:var(--ink);
+    display:flex; align-items:center; gap:10px; flex-wrap:wrap;
+  }
+  .story-section h2 span{
+    font-size:14px; font-family:'Work Sans', sans-serif;
+    padding:3px 10px; border-radius:3px; text-transform:uppercase; font-weight:600;
+  }
+  .pill-problem{background:rgba(224, 138, 62, 0.15); color:#86551B; border:1px solid rgba(224, 138, 62, 0.3);}
+  .pill-design{background:rgba(110, 131, 103, 0.15); color:#55624B; border:1px solid rgba(110, 131, 103, 0.3);}
+  .pill-result{background:rgba(193, 106, 46, 0.2); color:var(--ember-text); border:1px solid rgba(193, 106, 46, 0.4);}
+
+  .story-section p{color:var(--ink-muted); font-size:16px; line-height:1.65; margin-bottom:14px;}
+
+  .bullet-list{list-style:none; padding:0; margin:16px 0; display:flex; flex-direction:column; gap:12px;}
+  .bullet-list li{
+    background:var(--bg-panel); border:1px solid var(--line); padding:16px 20px;
+    border-radius:var(--radius); color:var(--ink); font-size:15px; line-height:1.5;
+    border-left:3px solid var(--moss);
+  }
+  .bullet-list li strong{color:var(--ember-bright);}
+
+  .cta-box{
+    background:var(--bg-panel); border:1px solid var(--line); border-radius:var(--radius);
+    padding:28px 24px; position:sticky; top:100px;
+  }
+  .cta-box h3{font-size:20px; margin-bottom:12px;}
+  .cta-box p{font-size:14px; color:var(--ink-muted); margin-bottom:20px;}
+  .btn-sidebar{
+    display:block; text-align:center; background:var(--ember); color:#16130E;
+    padding:12px; border-radius:var(--radius); font-weight:600; font-size:14.5px;
+    transition:background 0.2s ease;
+  }
+  .btn-sidebar:hover{background:var(--ember-bright);}
+
+  /* Photo Showcase Gallery Grid */
+  .photo-grid-section{
+    padding:40px 0 64px; border-top:1px solid var(--line);
+  }
+  .photo-grid-section h2{font-size:28px; margin-bottom:24px;}
+  .case-gallery-grid{
+    display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr));
+    gap:20px;
+  }
+  .gallery-card{
+    background:var(--bg-panel); border:1px solid var(--line); border-radius:var(--radius);
+    overflow:hidden; cursor:pointer; transition:transform 0.25s ease, border-color 0.25s ease;
+  }
+  .gallery-card:hover{
+    transform:translateY(-3px); border-color:var(--ember-bright);
+  }
+  .gallery-card img{
+    width:100%; height:230px; object-fit:cover; display:block;
+  }
+  .gallery-card .caption{
+    padding:14px 16px; font-size:13.5px; color:var(--ink-muted); background:var(--bg-panel);
+    border-top:1px solid var(--line);
+  }
+  .gallery-card .caption strong{color:var(--ink);}
+
+  /* Lightbox Modal */
+  .lightbox-modal{
+    display:none; position:fixed; inset:0; z-index:1000;
+    background:rgba(10,12,13,0.92); backdrop-filter:blur(8px);
+    align-items:center; justify-content:center; padding:24px;
+  }
+  .lightbox-modal.open{display:flex;}
+  .lightbox-content{
+    position:relative; max-width:1000px; width:100%; max-height:90vh;
+    display:flex; flex-direction:column; align-items:center;
+  }
+  .lightbox-content img{
+    max-width:100%; max-height:80vh; object-fit:contain; border-radius:var(--radius);
+    border:1px solid var(--line);
+  }
+  .lightbox-caption{
+    margin-top:12px; color:var(--ink); font-size:15px; text-align:center;
+  }
+  .lightbox-close{
+    position:absolute; top:-40px; right:0; background:none; border:none;
+    color:var(--ink); font-size:32px; cursor:pointer; line-height:1;
+  }
+
+  /* Footer */
+  footer{border-top:1px solid var(--line); padding:40px 0;}
+  .footer-row{display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; font-size:13.5px; color:var(--ink-muted);}
+
+  @media (max-width:860px){
+    .story-layout{grid-template-columns:1fr;}
+    .story-sidebar{position:static;}
+    .nav-links, .nav-cta{display:none;}
+    .nav-toggle{display:flex;}
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Cedar Privacy Run in Loveland, CO",
+  "description": "Ten posts and about seventy feet of cedar privacy fence in Loveland, CO: the old chain link removed, the old wooden gate rehung, posts set two feet deep around pine roots, a meter pedestal and the neighbor's irrigation.",
+  "image": "https://waxwinglandscaping.com/img/case-studies/loveland-privacy-fence/finished-run-with-meter.webp",
+  "author": {
+    "@type": "Organization",
+    "name": "Waxwing Landscaping"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Waxwing Landscaping",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://waxwinglandscaping.com/img/logo.png"
+    }
+  },
+  "url": "https://waxwinglandscaping.com/case-studies/loveland-cedar-privacy-fence.html"
+}
+</script>
+<link rel="stylesheet" href="/site.css">
+<script defer src="/site.js"></script>
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <a href="/index.html" class="brand"><svg class="brand-mark" width="28" height="28" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="26" fill="#C87955"/><g fill="#FFF9F0"><circle cx="30" cy="36" r="12"/><circle cx="44" cy="23" r="7.5"/><path d="M37 17.5 43 8l5 8Z"/><path d="M51 20.5 60 23.5l-9 3Z"/><path d="M20 41 8 50l13-4Z"/></g><circle cx="47" cy="21" r="1.4" fill="#3B2A22"/></svg>Waxwing <span>Landscaping</span></a>
+    <ul class="nav-links">
+      <li><a href="/index.html#services">Services</a></li>
+      <li><a href="/work.html" class="active">Our Work</a></li>
+      <li><a href="/about.html">About Us</a></li>
+      <li><a href="/blog/index.html">Blog</a></li>
+    </ul>
+    <a class="nav-cta" href="/contact.html">Get a quote</a>
+    <button aria-controls="nav-mobile-panel" aria-expanded="false" aria-label="Toggle menu" class="nav-toggle" id="nav-toggle" type="button">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+  <div class="nav-mobile-panel" id="nav-mobile-panel">
+    <a href="/index.html#services">Services</a>
+    <a href="/work.html">Our Work</a>
+    <a href="/about.html">About Us</a>
+    <a href="/blog/index.html">Blog</a>
+    <a href="/contact.html" class="nav-cta">Get a quote</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="breadcrumbs">
+    <a href="/index.html">Home</a> &rsaquo; <a href="/work.html">Our Work</a> &rsaquo; <span>Cedar Privacy Run, Loveland</span>
+  </div>
+
+  <section class="case-hero">
+    <div class="case-hero-eyebrow">Fencing &middot; Loveland, Colorado</div>
+    <h1>Cedar Privacy Run in Loveland</h1>
+    <p style="color:var(--ink-muted); max-width:62ch; font-size:17px;">Ten posts and about seventy feet of cedar, closed in over two working days. The old chain link came out, the old wooden gate went back on the new fence at the customer's request, and every post went two feet into ground that already had a pine, a meter pedestal and the neighbor's irrigation in it.</p>
+    <figure class="case-hero-media"><img src="/img/case-studies/loveland-privacy-fence/finished-run-with-meter.webp" srcset="/img/case-studies/loveland-privacy-fence/finished-run-with-meter-800.webp 800w, /img/case-studies/loveland-privacy-fence/finished-run-with-meter.webp 1200w" sizes="(max-width: 860px) 100vw, 800px" alt="Finished cedar privacy fence running past a white meter pedestal, with a pine at the near end" width="1200" height="900" fetchpriority="high" decoding="async"><figcaption>The finished run, from the yard side &middot; Loveland, Colorado</figcaption></figure>
+
+    <div class="case-meta-grid">
+      <div class="meta-card"><label>Location</label><span class="meta-value">Loveland, CO</span></div>
+      <div class="meta-card"><label>Material</label><span class="meta-value">Cedar</span></div>
+      <div class="meta-card"><label>Scope</label><span class="meta-value">Privacy Run &middot; 10 Posts</span></div>
+      <div class="meta-card"><label>Timeline</label><span class="meta-value">Two Working Days</span></div>
+    </div>
+  </section>
+
+  <div class="story-layout">
+    <div class="story-main">
+      <div class="story-section">
+        <h2><span class="pill-problem">The Site</span> A Rented House, New Tenants, and a Chain Link Line</h2>
+        <p>The owner rents the house out, and the tenants moving in wanted more privacy from the property next door. What stood on the line was old chain link with an old wooden gate hung in it.</p>
+        <p>The line itself was the hard part. A big spruce and a pine sit practically on it, the meter pedestal sits within inches of where the posts had to go, and the neighbor's irrigation runs underneath. None of that can be moved, so the fence has to be worked around it.</p>
+      </div>
+
+      <div class="story-section">
+        <h2><span class="pill-design">The Build</span> Ten Posts, Two Feet Deep, Around What Was Already There</h2>
+        <p>Cedar on the trailer on the morning of the first day, posts in concrete by the end of it, the run closed in on the second:</p>
+        <ul class="bullet-list">
+          <li><strong>1. Chain Link Out:</strong> Pulled the old chain link off the line before any new post went in, keeping the old wooden gate to go back on the new fence.</li>
+          <li><strong>2. Post Layout:</strong> Laid out ten posts down the same line, roughly seventy feet, holding the straight run the yard didn't have before.</li>
+          <li><strong>3. Hand-Dug Footings:</strong> 8-foot posts, set two feet deep in concrete &mdash; dug by hand around the pine roots and the irrigation lines rather than through them.</li>
+          <li><strong>4. Around the Meter:</strong> The pedestal sits on the line, so the posts were set and braced to clear it instead of moving a utility the customer would have had to pay to relocate.</li>
+          <li><strong>5. Gate Rehung:</strong> The original wooden gate was fitted back onto the new fence at the customer's request, rather than replaced.</li>
+        </ul>
+      </div>
+
+      <div class="story-section">
+        <h2><span class="pill-result">The Result</span> Privacy From the Neighbor, Two Days of Work</h2>
+        <p>Seventy feet of cedar where chain link used to be, a straight line held past a pine and a meter, and the gate the customer wanted to keep still where it belongs. Two working days, start to finish.</p>
+        <p>There's no photo of the gate here: it's the original, it's showing its age, and the customer asked us to leave it as it is rather than photograph it.</p>
+      </div>
+    </div>
+
+    <aside class="story-sidebar">
+      <div class="cta-box">
+        <h3>Fence on a line that isn't clear?</h3>
+        <p>A tree on the property line, a meter in the way, or irrigation you can't cut through &mdash; that's the part that decides how long a fence takes. The same approach is behind our <a href="/fencing-longmont.html">fence installation in Longmont</a>.</p>
+        <a href="/contact.html" class="btn-sidebar">Get a Free Estimate</a>
+      </div>
+    </aside>
+  </div>
+
+  <section class="photo-grid-section">
+    <h2>Project Progress &amp; Photo Gallery</h2>
+    <p style="color:var(--ink-muted); margin-bottom:24px;">Every photo from the two days. Click any one to view it full size.</p>
+
+    <div class="case-gallery-grid">
+      <div class="gallery-card" onclick="openLightbox('/img/case-studies/loveland-privacy-fence/cedar-on-trailer.webp', 'Day one: cedar boards loaded on the trailer outside the house')">
+        <img src="/img/case-studies/loveland-privacy-fence/cedar-on-trailer.webp" srcset="/img/case-studies/loveland-privacy-fence/cedar-on-trailer-400.webp 400w, /img/case-studies/loveland-privacy-fence/cedar-on-trailer-800.webp 800w, /img/case-studies/loveland-privacy-fence/cedar-on-trailer.webp 1200w" sizes="(max-width: 860px) 100vw, (max-width: 1100px) 50vw, 332px" alt="Cedar fence boards stacked on a flatbed trailer in front of a brick house" loading="lazy" decoding="async">
+        <div class="caption">🪵 <strong>Day One, 8:47am:</strong> Cedar on the trailer, before anything came off it.</div>
+      </div>
+      <div class="gallery-card" onclick="openLightbox('/img/case-studies/loveland-privacy-fence/old-chain-link-line.webp', 'Day one: the old chain link still standing on the line, ground bare under the pines')">
+        <img src="/img/case-studies/loveland-privacy-fence/old-chain-link-line.webp" srcset="/img/case-studies/loveland-privacy-fence/old-chain-link-line-400.webp 400w, /img/case-studies/loveland-privacy-fence/old-chain-link-line-800.webp 800w, /img/case-studies/loveland-privacy-fence/old-chain-link-line.webp 1200w" sizes="(max-width: 860px) 100vw, (max-width: 1100px) 50vw, 332px" alt="Old chain link fence running between pines in a bare side yard" loading="lazy" decoding="async">
+        <div class="caption">⛓️ <strong>Before:</strong> The old chain link, still on the line, right where the cedar was going.</div>
+      </div>
+      <div class="gallery-card" onclick="openLightbox('/img/case-studies/loveland-privacy-fence/cedar-and-concrete-staged.webp', 'Cedar boards and bags of concrete staged beside the first post holes')">
+        <img src="/img/case-studies/loveland-privacy-fence/cedar-and-concrete-staged.webp" srcset="/img/case-studies/loveland-privacy-fence/cedar-and-concrete-staged-400.webp 400w, /img/case-studies/loveland-privacy-fence/cedar-and-concrete-staged-800.webp 800w, /img/case-studies/loveland-privacy-fence/cedar-and-concrete-staged.webp 1200w" sizes="(max-width: 860px) 100vw, (max-width: 1100px) 50vw, 332px" alt="Cedar boards stacked on the ground with bags of concrete and a wheelbarrow of tools" loading="lazy" decoding="async">
+        <div class="caption">🧱 <strong>Staged:</strong> Cedar and concrete beside the first holes, chain link still up behind.</div>
+      </div>
+      <div class="gallery-card" onclick="openLightbox('/img/case-studies/loveland-privacy-fence/posts-set-in-concrete.webp', 'End of day one: posts set in concrete along the line, meter pedestal on the left')">
+        <img src="/img/case-studies/loveland-privacy-fence/posts-set-in-concrete.webp" srcset="/img/case-studies/loveland-privacy-fence/posts-set-in-concrete-400.webp 400w, /img/case-studies/loveland-privacy-fence/posts-set-in-concrete-800.webp 800w, /img/case-studies/loveland-privacy-fence/posts-set-in-concrete.webp 1200w" sizes="(max-width: 860px) 100vw, (max-width: 1100px) 50vw, 332px" alt="Row of new cedar posts set in concrete beside a pine and a white meter pedestal" loading="lazy" decoding="async">
+        <div class="caption">📏 <strong>End of Day One:</strong> Posts in concrete, working around the pine and the pedestal.</div>
+      </div>
+      <div class="gallery-card" onclick="openLightbox('/img/case-studies/loveland-privacy-fence/meter-and-irrigation.webp', 'Post footing worked in beside the meter pedestal and the neighbor\'s irrigation box')">
+        <img src="/img/case-studies/loveland-privacy-fence/meter-and-irrigation.webp" srcset="/img/case-studies/loveland-privacy-fence/meter-and-irrigation-400.webp 400w, /img/case-studies/loveland-privacy-fence/meter-and-irrigation-800.webp 800w, /img/case-studies/loveland-privacy-fence/meter-and-irrigation.webp 1200w" sizes="(max-width: 860px) 100vw, (max-width: 1100px) 50vw, 332px" alt="Close view of a cedar post footing next to a white utility pedestal and a green irrigation box" loading="lazy" decoding="async">
+        <div class="caption">🚧 <strong>Everything at Once:</strong> The pedestal, the irrigation box, and a post that had to miss both.</div>
+      </div>
+      <div class="gallery-card" onclick="openLightbox('/img/case-studies/loveland-privacy-fence/posts-across-the-yard.webp', 'The new posts standing across the yard under the spruce, chain link still behind')">
+        <img src="/img/case-studies/loveland-privacy-fence/posts-across-the-yard.webp" srcset="/img/case-studies/loveland-privacy-fence/posts-across-the-yard-400.webp 400w, /img/case-studies/loveland-privacy-fence/posts-across-the-yard-800.webp 800w, /img/case-studies/loveland-privacy-fence/posts-across-the-yard.webp 1200w" sizes="(max-width: 860px) 100vw, (max-width: 1100px) 50vw, 332px" alt="New cedar posts standing in a line across a yard beneath a large spruce tree" loading="lazy" decoding="async">
+        <div class="caption">🌲 <strong>The Line:</strong> Posts standing under the spruce, before a single board went on.</div>
+      </div>
+      <div class="gallery-card" onclick="openLightbox('/img/case-studies/loveland-privacy-fence/run-end-by-chain-link.webp', 'Day two: the finished cedar run, ending where the remaining chain link turns the corner')">
+        <img src="/img/case-studies/loveland-privacy-fence/run-end-by-chain-link.webp" srcset="/img/case-studies/loveland-privacy-fence/run-end-by-chain-link-400.webp 400w, /img/case-studies/loveland-privacy-fence/run-end-by-chain-link-800.webp 800w, /img/case-studies/loveland-privacy-fence/run-end-by-chain-link.webp 1200w" sizes="(max-width: 860px) 100vw, (max-width: 1100px) 50vw, 332px" alt="Finished cedar privacy fence ending at a corner where chain link turns away" loading="lazy" decoding="async">
+        <div class="caption">✓ <strong>Day Two:</strong> The run closed in, ending where the chain link turns the corner.</div>
+      </div>
+      <div class="gallery-card" onclick="openLightbox('/img/case-studies/loveland-privacy-fence/run-from-the-yard.webp', 'The finished run seen from the yard, under the spruce, with the shed at the right')">
+        <img src="/img/case-studies/loveland-privacy-fence/run-from-the-yard.webp" srcset="/img/case-studies/loveland-privacy-fence/run-from-the-yard-400.webp 400w, /img/case-studies/loveland-privacy-fence/run-from-the-yard-800.webp 800w, /img/case-studies/loveland-privacy-fence/run-from-the-yard.webp 1200w" sizes="(max-width: 860px) 100vw, (max-width: 1100px) 50vw, 332px" alt="Finished cedar fence line viewed from the yard beneath a large spruce" loading="lazy" decoding="async">
+        <div class="caption">🏡 <strong>From the Yard:</strong> The whole run, as the tenants see it now.</div>
+      </div>
+    </div>
+  </section>
+  <section class="case-study-cta" aria-labelledby="case-study-cta">
+    <h2 id="case-study-cta">Need a privacy fence on an awkward line?</h2>
+    <p>Tell us what's already in the ground &mdash; trees, meters, irrigation, old fence &mdash; and we'll tell you what it takes to build around it.</p>
+    <a href="/contact.html#service=fencing" class="btn-sidebar">Request a Similar Project</a>
+  </section>
+</main>
+
+<!-- Lightbox Modal -->
+<div class="lightbox-modal" id="lightbox-modal" onclick="closeLightbox(event)">
+  <div class="lightbox-content">
+    <button class="lightbox-close" onclick="closeLightbox(event)">&times;</button>
+    <img id="lightbox-img" src="" alt="">
+    <div class="lightbox-caption" id="lightbox-caption"></div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap footer-row">
+    <div>© 2026 Waxwing Landscaping All rights reserved.</div>
+    <div>Free on-site estimates · Longmont &amp; Lafayette, CO</div>
+  </div>
+</footer>
+
+<script>
+function openLightbox(imgSrc, caption) {
+  const modal = document.getElementById('lightbox-modal');
+  const modalImg = document.getElementById('lightbox-img');
+  const modalCaption = document.getElementById('lightbox-caption');
+  if (modal && modalImg) {
+    modalImg.src = imgSrc;
+    modalCaption.textContent = caption || '';
+    modal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+}
+function closeLightbox(e) {
+  if (e && e.target && (e.target.id === 'lightbox-modal' || e.target.classList.contains('lightbox-close'))) {
+    const modal = document.getElementById('lightbox-modal');
+    if (modal) {
+      modal.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+  }
+}
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape') {
+    const modal = document.getElementById('lightbox-modal');
+    if (modal && modal.classList.contains('open')) {
+      modal.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+  }
+});
+
+// Mobile nav toggle
+var navToggle = document.getElementById('nav-toggle');
+var navPanel = document.getElementById('nav-mobile-panel');
+if (navToggle && navPanel) {
+  navToggle.addEventListener('click', function(){
+    var isOpen = navPanel.classList.toggle('open');
+    navToggle.classList.toggle('open', isOpen);
+    navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+}
+</script>
+</body>
+</html>
