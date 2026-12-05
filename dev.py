@@ -55,6 +55,22 @@ class NoCacheHandler(SimpleHTTPRequestHandler):
         self.send_header("Pragma", "no-cache")
         super().end_headers()
 
+    def translate_path(self, path):
+        """Serve the extensionless URLs production serves.
+
+        build.py rewrites every internal link to /fencing-longmont, and the host
+        maps that onto fencing-longmont.html. SimpleHTTPRequestHandler does not,
+        so without this every internal link on the site 404s locally even though
+        the page it points at is sitting in dist/.
+        """
+        resolved = super().translate_path(path)
+        candidate = Path(resolved)
+        if not candidate.exists() and not candidate.suffix:
+            as_html = candidate.with_suffix(".html")
+            if as_html.is_file():
+                return str(as_html)
+        return resolved
+
 
 requested = int(sys.argv[1]) if len(sys.argv) > 1 else PORT
 port = pick_port(requested)
