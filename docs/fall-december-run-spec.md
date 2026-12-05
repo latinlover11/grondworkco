@@ -489,6 +489,18 @@ a bigger quote; still done in December while the weather allows. **House decline
 (the lead gutter frame and the `1370` house number) — ship-as-is stands, so the "debris is hard to
 read at page scale" caveat above is accepted, not pending.
 
+**Hero replaced — House caught a right-photo/wrong-job on the featured image (2026-12-05).** The
+page's hero was `cleanup-after-overview.webp`, which is the **same file** `case-studies/seasonal-landscape-cleanup.html`
+("Seasonal Landscape Clean-up & Invasive Weed Mitigation") opens with — so a fall-cleanup page was
+leading with the weed/maintenance job. Swapped for `IMG_20261204_084510` from this run (two crew, blower
+and rake, white bag, stone house), derived as `img/case-studies/fall-hero-crew.webp` (1200×900) and
+`-800` (800×600): the originals are 4080×3060 and the hero box is 4:3 with `object-fit: cover`, so the
+full frame ships with **no crop**. Caption changed with it — "4 December — blower, rake and bag, in that
+order" — because the old one ("A yard going into winter the way it should") described a finished yard.
+`cleanup-after-overview` stays where it belongs: the seasonal case study, its `/work` card and the blog.
+Lesson: a "featured" image is the one nobody audits, and sharing a file across pages is invisible in
+the page source — grep the filename before calling a photo done.
+
 **Shipped:** commit `30e6df3`, deployment `16c71074.waxwing-dc3.pages.dev`, `--check` PASS. Live
 verified: title, gutter FAQ card (and 5-question `FAQPage`), both gutter figures and the trailer 200,
 `/img/case-studies/fallcleanuprun/` 404. Nothing in §7 has gone out — the caption pack is prepared,
