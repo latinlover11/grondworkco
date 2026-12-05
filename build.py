@@ -31,7 +31,7 @@ COPY_DIRS = {"fonts"}
 # originals waiting to be sorted into a gallery (each is 5-6 MB). `img/` is
 # copied verbatim, so a new drop-off lands in dist/ at ~50 MB unless it is named
 # here. Add the folder, not the files, so nothing has to be re-listed per photo.
-IMG_STAGING = ("img/photos-to-sort/", "img/case-studies/loveland_fence_job/", "img/case-studies/loveland_aspen_job/")
+IMG_STAGING = ("img/photos-to-sort/", "img/case-studies/loveland_fence_job/", "img/case-studies/loveland_aspen_job/", "img/case-studies/longmont_rose_garden_job/")
 
 # Print PDFs regenerated from their HTML sources on every build.
 PDF_JOBS = [

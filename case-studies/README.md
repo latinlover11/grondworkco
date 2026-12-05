@@ -2,7 +2,7 @@
 
 ## Overview
 
-Thirteen finished-project pages forming the site's portfolio. The build treats
+Fourteen finished-project pages forming the site's portfolio. The build treats
 them as a linked set: each page automatically gets a "related projects"
 section pointing at its three closest siblings.
 
@@ -11,13 +11,15 @@ section pointing at its three closest siblings.
 - Pages: `cedar-privacy-fence.html`, `fort-collins-retaining-wall-patio.html`,
   `front-bed-gravel-edging.html`, `front-yard-xeriscape.html`,
   `lafayette-cedar-fence.html`, `lafayette-downspout-drainage.html`,
-  `lakewood-privacy-fence.html`, `longmont-flagstone-entry.html`,
+  `lakewood-privacy-fence.html`, `longmont-drip-and-bed-rebuild.html`,
+  `longmont-flagstone-entry.html`,
   `river-rock-parking-pad.html`, `seasonal-landscape-cleanup.html`,
   `vertical-flagstone-longmont.html`, `loveland-cedar-privacy-fence.html`,
   `loveland-aspen-removal.html`
 - Topic classification is derived from the filename at build time
-  (`build.py` `CASE_TOPICS`, lines 126–132): fence, drainage, stone,
-  hardscape, planting.
+  (`build.py` `CASE_TOPICS`, lines ~159–169): fence, drainage, stone,
+  hardscape, planting, tree. `planting` also matches `bed`, so
+  `longmont-drip-and-bed-rebuild` pairs with the bed and xeriscape pages.
 
 ## Invariants
 
@@ -28,8 +30,8 @@ section pointing at its three closest siblings.
   page contains `</main>` (`build.py` `inject_case_related`, lines 151–165) —
   keep the `</main>` closing tag intact.
 - Each related card's label is the target page's `<title>` minus the
-  ` | Waxwing` suffix (`build.py` `case_label`, lines 139–148; all twelve
-  pages end their titles with exactly that suffix, checked 2026-11-22).
+  ` | Waxwing` suffix (`build.py` `case_label`, lines 139–148; all fourteen
+  pages end their titles with exactly that suffix, checked 2026-12-05).
 - Gallery images are referenced root-absolute (`/img/case-studies/...`) and
   served as `.webp`. Layout varies by page (verified 2026-11-05): seven
   pages use `<project-slug>/N-<description>.webp` numbered process shots;
