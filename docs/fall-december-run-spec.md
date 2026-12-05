@@ -489,4 +489,7 @@ a bigger quote; still done in December while the weather allows. **House decline
 (the lead gutter frame and the `1370` house number) — ship-as-is stands, so the "debris is hard to
 read at page scale" caveat above is accepted, not pending.
 
-**Not done:** committed, deployed, posted. Nothing in §7 has gone out.
+**Shipped:** commit `30e6df3`, deployment `16c71074.waxwing-dc3.pages.dev`, `--check` PASS. Live
+verified: title, gutter FAQ card (and 5-question `FAQPage`), both gutter figures and the trailer 200,
+`/img/case-studies/fallcleanuprun/` 404. Nothing in §7 has gone out — the caption pack is prepared,
+posting is House's.
