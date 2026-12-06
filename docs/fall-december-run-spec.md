@@ -326,8 +326,10 @@ addendum's two frames.
 1. ~~Is `IMG_20261202_153911` the same address as `IMG_20261202_100427`?~~ **Answered by the
    frames themselves — different properties (§5.1).** Override only if you know the photos
    mislead.
-2. Is the Total Winterize bullet still correct as *"single-storey homes"*, now that gutters are
-   sold year-round? It may want a second line rather than a bracket.
+2. ~~Is the Total Winterize bullet still correct as "single-storey homes", now that gutters are
+   sold year-round?~~ **Answered 2026-12-05: it wasn't.** The bracket read as a limitation, so the
+   bullet is now *"Gutter and downspout clearing — single-story runs included, multi-level quoted"*,
+   which says what the visit covers and matches the FAQ card's answer on the same page.
 3. Post D has a shelf life — should the pack carry a note to retire it after the holidays, or do
    you want a fifth post for January instead?
 
