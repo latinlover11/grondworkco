@@ -501,6 +501,15 @@ order" — because the old one ("A yard going into winter the way it should") de
 Lesson: a "featured" image is the one nobody audits, and sharing a file across pages is invisible in
 the page source — grep the filename before calling a photo done.
 
+**Blog post 8's feature was tree work, not cleanup — fixed (House, 2026-12-05).** The post is titled
+*What a fall cleanup week actually looks like*, and its lead image (and its `BlogPosting.image`, and
+its card on `/blog`) was `poplar-removal-crew.webp` — the aspen/poplar removal crew. The tree frame
+now sits inside "The poplars come down once the leaves are off", which is what it illustrates, and a
+new feature leads the post: `IMG_20261204_124847` (leaf-covered lawn and brick patio, crew member
+carrying a bag), derived as `img/case-studies/fall-december-run/patio-under-leaves.webp` (1200×900) +
+`-800`. Caption "4 December — the last leaf drop across a lawn and patio, crew already on it."
+Nothing was cropped, and no other page's feature was reused — this frame was unused until now.
+
 **Shipped:** commit `30e6df3`, deployment `16c71074.waxwing-dc3.pages.dev`, `--check` PASS. Live
 verified: title, gutter FAQ card (and 5-question `FAQPage`), both gutter figures and the trailer 200,
 `/img/case-studies/fallcleanuprun/` 404. Nothing in §7 has gone out — the caption pack is prepared,
