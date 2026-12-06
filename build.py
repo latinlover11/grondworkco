@@ -933,6 +933,10 @@ HEADERS_RULES = [
 RETIRED_URLS = [
     ("/case-studies/cedar-privacy-fence.html", "/case-studies/lafayette-cedar-fence"),
     ("/case-studies/cedar-privacy-fence", "/case-studies/lafayette-cedar-fence"),
+    ("/blog/blog-post-4.html", "/blog"),
+    ("/blog/blog-post-4", "/blog"),
+    ("/blog/blog-post-6.html", "/blog"),
+    ("/blog/blog-post-6", "/blog"),
 ]
 
 

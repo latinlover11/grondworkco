@@ -2,7 +2,7 @@
 
 ## Overview
 
-The site's blog: seven posts plus the index (eight HTML files). Posts are
+The site's blog: six posts plus the index (seven HTML files). Posts are
 hand-authored in this directory and receive the same build transforms as
 every other page; nothing here is generated.
 
@@ -10,12 +10,14 @@ every other page; nothing here is generated.
 
 - `index.html` — blog landing page (linked from the site nav,
   `build.py` line 41: `/blog/index.html`).
-- `blog-post-1.html` … `blog-post-8.html` — the eight posts, in editorial
-  order by number.
+- `blog-post-1.html`, `blog-post-2.html`, `blog-post-3.html`, `blog-post-5.html`,
+  `blog-post-7.html`, `blog-post-8.html` — the six posts, in editorial order by
+  number. (Posts 4 and 6 were removed; `build.py` `RETIRED_URLS` 301s their old
+  URLs to `/blog`.)
 
 ## Invariants
 
-- Page titles end with ` | Waxwing` (re-verified 2026-11-22 across all nine files: the eight posts plus `index.html`).
+- Page titles end with ` | Waxwing` (re-verified 2026-11-22 across every blog file).
   OG- and Twitter-card injection copies each page's full `<title>` verbatim
   (`build.py` `inject_og_tags` line 209, `inject_twitter_card` line 289);
   the suffix-splitting `case_label` helper (lines 139–148) runs only on
