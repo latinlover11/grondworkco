@@ -503,9 +503,11 @@ the page source — grep the filename before calling a photo done.
 
 **Blog post 8's feature was tree work, not cleanup — fixed (House, 2026-12-05).** The post is titled
 *What a fall cleanup week actually looks like*, and its lead image (and its `BlogPosting.image`, and
-its card on `/blog`) was `poplar-removal-crew.webp` — the aspen/poplar removal crew. The tree frame
-now sits inside "The poplars come down once the leaves are off", which is what it illustrates, and a
-new feature leads the post: `IMG_20261204_124847` (leaf-covered lawn and brick patio, crew member
+its card on `/blog`) was `poplar-removal-crew.webp` — the aspen/poplar removal crew. It was moved
+into "The poplars come down once the leaves are off" and then **removed from the post entirely** on
+House's call the same evening — *"its not fall cleanup"* — so the post carries no tree-work photography
+at all. `img/case-studies/poplar-removal-crew.webp` is now referenced by no page. A new feature leads
+the post: `IMG_20261204_124847` (leaf-covered lawn and brick patio, crew member
 carrying a bag), derived as `img/case-studies/fall-december-run/patio-under-leaves.webp` (1200×900) +
 `-800`. Caption "4 December — the last leaf drop across a lawn and patio, crew already on it."
 Nothing was cropped, and no other page's feature was reused — this frame was unused until now.
