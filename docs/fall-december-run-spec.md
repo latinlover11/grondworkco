@@ -510,7 +510,10 @@ at all. `img/case-studies/poplar-removal-crew.webp` is now referenced by no page
 the post: `IMG_20261204_124847` (leaf-covered lawn and brick patio, crew member
 carrying a bag), derived as `img/case-studies/fall-december-run/patio-under-leaves.webp` (1200×900) +
 `-800`. Caption "4 December — the last leaf drop across a lawn and patio, crew already on it."
-Nothing was cropped, and no other page's feature was reused — this frame was unused until now.
+Nothing was cropped, and no other page's feature was reused — this frame was unused until now. House then asked for a **clean lawn** shot as well: `IMG_20261204_141230` (green lawn, raked gravel
+bed, wreath up) became `clean-lawn.webp` 1200×900 + `-800`, placed at the end of "The leaves are the
+easy part" so the post has its after-the-work frame. Note for the record: the house number **1370**
+is legible on the brick — shipped uncropped per the same no-crop decision.
 
 **Shipped:** commit `30e6df3`, deployment `16c71074.waxwing-dc3.pages.dev`, `--check` PASS. Live
 verified: title, gutter FAQ card (and 5-question `FAQPage`), both gutter figures and the trailer 200,
