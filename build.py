@@ -438,6 +438,20 @@ GA4_LEAD_EVENT = (
     "</script>"
 ) if GA4_TAGS else ""
 
+# Phone-call clicks: the same number sits in the header on every page, plus the
+# mobile CTA bar, the quote sheet, contact, privacy, accessibility, thank-you and
+# every blog post. One listener covers them all - gtag is defined by GA4_TAGS in
+# <head>, so this listener only ships when GA4 is active.
+GA4_TEL_EVENT = (
+    "<script>"
+    "document.addEventListener('click',function(e){"
+    "var a=e.target.closest('a[href^=\"tel:\"]');"
+    "if(!a||!window.gtag)return;"
+    "gtag('event','click',{'event_category':'phone','event_label':a.href,'page_location':location.origin+location.pathname});"
+    "});"
+    "</script>"
+) if GA4_TAGS else ""
+
 # Anything that measures has to be described in privacy.html - either the tag this
 # build emits or the beacon the edge adds behind its back.
 ANALYTICS_ACTIVE = bool(ANALYTICS_TAGS) or EDGE_ANALYTICS or bool(GA4_TAGS)
@@ -870,6 +884,8 @@ def build_html(source: Path, target: Path) -> None:
         content = content.replace("</head>", GA4_TAGS + "\n</head>", 1)
     if GA4_LEAD_EVENT and source.name == "thank-you.html":
         content = content.replace("</body>", GA4_LEAD_EVENT + "\n</body>", 1)
+    if GA4_TEL_EVENT:
+        content = content.replace("</body>", GA4_TEL_EVENT + "\n</body>", 1)
     content = inject_skip_link(content)
     if source.name == "privacy.html":
         content = apply_analytics_policy(content)
