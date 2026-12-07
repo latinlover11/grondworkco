@@ -1,0 +1,106 @@
+WAXWING SITE PHOTO EDIT LIST — 2026-12-06
+Repo: ~/Projects/Web-dev/grondworkco
+Visual index: docs/photo-privacy-overview.jpg (tiles are numbered to match this list)
+
+Tags: P = person to cover, A = visible house number, L = third-party logo.
+Each photo also exists as -250, -400 and -800 WebP files. Edit the base file,
+export each smaller size with its matching filename, then run: python3 build.py
+
+1. [P] img/case-studies/fall-hero-crew.webp
+   fall-cleanup-longmont.html (hero) — two crew, heads down/away
+
+2. [P] img/case-studies/cleanup-corner-before.webp
+   fall-cleanup-longmont.html — one crew blowing leaves, seen from behind
+   (also has a .jpg, but that one is not published)
+
+3. [P] img/case-studies/cleanup-corner-haul.webp
+   fall-cleanup-longmont.html — one crew hauling a bag, second worker by the shed
+
+4. [P] img/case-studies/cleanup-cottonwoods-before.webp
+   fall-cleanup-longmont.html — three crew, small in frame, backs turned
+
+5. [P] img/case-studies/cleanup-cottonwoods-mid.webp
+   fall-cleanup-longmont.html — two crew, foreground raker in profile
+
+6. [P] img/case-studies/fall-december-run/patio-under-leaves.webp
+   blog/blog-post-8.html + blog/index.html — one crew carrying a bag, back turned
+
+7. [P] img/case-studies/fort-collins-retaining-wall-patio/2-turf-stripped-graded-bed.webp
+   fort-collins case study + work.html — one worker on the tiller
+
+8. [P] img/case-studies/fort-collins-retaining-wall-patio/4-concrete-terrace-pour.webp
+   fort-collins case study + work.html — worker cropped at the far-left edge
+
+9. [P] img/case-studies/fort-collins-retaining-wall-patio/5-retaining-wall-build.webp
+   fort-collins case study + work.html — two crew, faces visible (one waving)
+
+10. [P][A] img/case-studies/front-rock-after-installed.webp
+    front-yard-xeriscape case study + work.html — worker by the tree, back turned
+    house number 2309 above the garage, left edge
+
+11. [P] img/case-studies/front-rock-prep-clearing.webp
+    front-yard-xeriscape case study + work.html — worker with backpack blower
+
+12. [P][A] img/case-studies/front-rock-prep-stringline.webp
+    front-yard-xeriscape case study + work.html — worker blowing along the fence
+    house number 2309 on the garage fascia, top centre
+
+13. [P] img/case-studies/front-rock-trailer-loading.webp
+    front-yard-xeriscape case study + work.html — two workers on the trailer
+
+14. [P] img/case-studies/lafayette-cedar-fence/1-concrete-sawing-layout.webp
+    lafayette-cedar-fence case study + fencing-lafayette.html + work.html
+    one worker in the street, distant, hard hat
+
+15. [P] img/case-studies/lakewood-privacy-fence/1-lakewood-privacy-fence.webp
+    lakewood-privacy-fence case study + work.html — two workers far back by the truck
+
+16. [P] img/case-studies/longmont-drip-and-bed-rebuild/old-beds-stripped.webp
+    longmont-drip case study + work.html — two workers, kneeling one's face visible
+
+17. [P] img/case-studies/longmont-flagstone-entry/1-flagstone-step-footing-prep.webp
+    longmont-flagstone case study + work.html — two workers at the porch
+
+18. [P] img/case-studies/longmont-flagstone-entry/2-sod-rolls-mulch-beds-progress.webp
+    longmont-flagstone case study + work.html — one worker walking away
+
+19. [P] img/case-studies/loveland-aspen-removal/aspen-clump-before.webp
+    loveland-aspen case study + work.html — worker at the base of the aspens
+
+20. [P] img/case-studies/loveland-aspen-removal/ladder-up-the-aspen.webp
+    loveland-aspen case study + work.html — two workers with chainsaw and ladder
+
+21. [P] img/case-studies/loveland-aspen-removal/top-of-the-middle-aspen.webp
+    loveland-aspen case study + work.html — climber high in the tree
+
+22. [P] img/case-studies/river-rock-cleanup.webp
+    river-rock-parking-pad case study + work.html — one worker blowing, back turned
+
+23. [P] img/case-studies/vertical-flagstone-longmont/2-tree-ring-edging-excavation.webp
+    vertical-flagstone case study + work.html — worker cut off at the left edge
+
+24. [A] img/case-studies/fall-december-run/clean-lawn.webp
+    blog/blog-post-8.html — house number 1370 on the brick pillar
+
+25. [A] img/case-studies/fence-material-trailer.webp
+    not linked from any page, but still published at /img/case-studies/...
+    house number 1316 above the garage
+
+26. [A][L] img/case-studies/loveland-privacy-fence/cedar-on-trailer.webp
+    loveland-cedar-privacy-fence case study + work.html
+    house number 1316 above the garage + red "ECH TRAILERS" decal on the trailer
+
+27. [L] img/case-studies/blowout-rig.webp
+    blog/blog-post-7.html + blog/index.html
+    white F-250 carries a script "Landscaping" logo with a leaf mark (not Waxwing's
+    bird mark — looks like the previous employer's branding), plus the factory
+    "FX4 Off Road" decal. Logo is tiny in the source; check the original photo.
+
+ALSO WORTH FIXING (no photo edit needed)
+- img/case-studies/recent-work/block-wall-build.webp (hardscaping-longmont.html and
+  work.html) has alt text saying "Two crew members setting curved block edging".
+  There are no people in that photo. Update the alt text.
+- Incidental logos: City of Lafayette cart in
+  lafayette-cedar-fence/1-concrete-sawing-layout.webp; ADT yard sign in
+  fall-hero-crew.webp. Probably harmless.
+- No Waxwing-branded vehicle appears in any site photo.

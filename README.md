@@ -139,13 +139,16 @@ build time.
 
 ### Priority 1 — fills an empty slot now
 
-- [ ] **Crew photo — About page story section** (replaces the bluestone-patio
-  stand-in the About page currently borrows from
-  `img/case-studies/bluestone-patio.webp`)
+- [ ] **Crew photo — About page story section** (replaces the project photo the
+  About page currently borrows from
+  `img/case-studies/front-bed-gravel-edging/3-completed-front-bed-gravel-edging.webp`)
   **Parked until roughly mid-January 2027** — the owner isn't ready for this
   shoot yet. Don't add a placeholder image or a "Meet the crew" section in the
-  meantime; the About page keeps the bluestone-patio stand-in until a real
+  meantime; the About page keeps that real project photo until a real
   candid lands. Revisit after the fall campaign wraps.
+  *(The previous stand-in, `img/case-studies/bluestone-patio.webp`, was found to
+  be AI-generated on 2026-12-06 and removed from the site; see
+  `docs/marketing/social/README.md`.)*
   Candid working shot beats a posed lineup: crew on a job site or with the
   truck/trailer, landscape 3:2, everyone identifiable. `alt` text will name it
   honestly, so it should genuinely show the crew.
